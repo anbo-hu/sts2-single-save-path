@@ -1,0 +1,12 @@
+{
+  "id": "SingleSavePath",
+  "name": "Single Save Path",
+  "author": "anbo",
+  "description": "Unifies vanilla and modded save directories so unlocks, progress, and run history stay shared without creating a separate modded save folder.",
+  "version": "1.0.0",
+  "min_game_version": "0.115.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
